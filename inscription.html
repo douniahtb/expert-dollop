@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Create Account</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="validation.js"></script>
+</head>
+
+<body>
+
+    <a href="index.html">Back to home</a>
+
+    <h1>Create an Account</h1>
+
+    <form method="POST" action="inscription.php" onsubmit="return Validation_infos()">
+
+        <table border="1">
+
+            <tr>
+                <td>First Name :</td>
+                <td><input type="text" id="fname" name="fname" required></td>
+            </tr>
+
+            <tr>
+                <td>Last Name :</td>
+                <td><input type="text" id="lname" name="lname" required></td>
+            </tr>
+
+            <tr>
+                <td>Age :</td>
+                <td><input type="number" id="age" name="age" min="1" max="120"></td>
+            </tr>
+
+            <tr>
+                <td>Wilaya :</td>
+                <td>
+                    <select id="wilaya" name="wilaya">
+                        <option value="">-- Select Wilaya --</option>
+                        <option value="Setif">Setif</option>
+                        <option value="Alger">Alger</option>
+                        <option value="Oran">Oran</option>
+                        <option value="Constantine">Constantine</option>
+                        <option value="Annaba">Annaba</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Phone :</td>
+                <td><input type="tel" id="phone" name="phone"></td>
+            </tr>
+
+            <tr>
+                <td>Email :</td>
+                <td><input type="email" id="email" name="email" required></td>
+            </tr>
+
+            <tr>
+                <td>Address :</td>
+                <td><textarea id="address" name="address" rows="3" cols="20"></textarea></td>
+            </tr>
+
+            <tr>
+                <td>Password :</td>
+                <td><input type="password" id="password" name="password" required></td>
+            </tr>
+
+            <tr>
+                <td>Confirm Password :</td>
+                <td><input type="password" id="confirm_password" name="confirm_password" required></td>
+            </tr>
+
+            <tr>
+                <td>Gender :</td>
+                <td>
+                    <input type="radio" name="gender" id="male" value="Male"> Male
+                    <input type="radio" name="gender" id="female" value="Female"> Female
+                </td>
+            </tr>
+
+            <tr>
+                <td align="center">
+                    <input type="submit" value="Create Account">
+                </td>
+
+                <td align="center">
+                    <input type="reset" value="Cancel">
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+</body>
+</html>
